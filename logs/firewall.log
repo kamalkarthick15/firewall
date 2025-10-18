@@ -1,0 +1,90 @@
+2025-09-22 20:11:28,466 - INFO - Initializing Adaptive Firewall System
+2025-09-22 20:11:28,841 - WARNING - Wireshark is installed, but cannot read manuf !
+2025-09-22 20:12:52,812 - INFO - Initializing Adaptive Firewall System
+2025-09-22 20:12:53,168 - WARNING - Wireshark is installed, but cannot read manuf !
+2025-09-22 20:14:54,412 - INFO - Initializing Adaptive Firewall System
+2025-09-22 20:14:54,765 - WARNING - Wireshark is installed, but cannot read manuf !
+2025-09-22 20:14:57,521 - INFO - ✓ All dependencies imported successfully
+2025-09-22 20:30:48,124 - root - INFO - Starting Packet Capture Module
+2025-09-22 20:31:18,191 - root - INFO - Starting Packet Capture Module
+2025-09-22 20:31:20,246 - PacketSniffer - INFO - Starting packet capture on interface Ethernet for 30 seconds
+2025-09-22 20:31:50,251 - PacketSniffer - INFO - Packet capture completed. Captured 0 packets in 30.00 seconds
+2025-09-22 20:33:20,637 - root - INFO - Starting Packet Capture Module
+2025-09-22 20:33:20,682 - NetworkUtils - WARNING - Interface test failed: Interface 'Wifi' not found !
+2025-09-22 20:35:10,142 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:35:26,980 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:35:27,217 - PacketSniffer - INFO - Starting packet capture on interface Wi-Fi for 30 seconds
+2025-09-22 20:35:57,282 - PacketSniffer - INFO - Packet capture completed. Captured 213 packets in 30.06 seconds
+2025-09-22 20:35:57,344 - PacketSniffer - INFO - Packet data saved to data/packet_capture_20250922_203557.csv
+2025-09-22 20:36:56,529 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:36:56,576 - NetworkUtils - WARNING - Interface test failed: Interface 'wlan0mon' not found !
+2025-09-22 20:37:24,872 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:37:24,917 - NetworkUtils - WARNING - Interface test failed: Interface 'wlan0mon' not found !
+2025-09-22 20:47:38,227 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:47:38,802 - PacketSniffer - INFO - Starting packet capture on interface Wi-Fi for 30 seconds
+2025-09-22 20:48:08,849 - PacketSniffer - INFO - Packet capture completed. Captured 596 packets in 30.05 seconds
+2025-09-22 20:48:08,878 - PacketSniffer - INFO - Packet data saved to data/packet_capture_20250922_204808.csv
+2025-09-22 20:48:28,301 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:48:28,473 - FeatureExtractor - INFO - Extracting features from 213 packets...
+2025-09-22 20:48:47,429 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:48:47,446 - FeatureExtractor - INFO - Extracting features from 596 packets...
+2025-09-22 20:50:27,940 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:50:27,963 - FeatureExtractor - INFO - Extracting features from 596 packets...
+2025-09-22 20:50:27,970 - FeatureExtractor - INFO - Feature extraction complete. Extracted features for 34 sessions.
+2025-09-22 20:50:27,982 - root - INFO - Extracted features saved to data/packet_capture_20250922_204808_features.csv
+2025-09-22 20:53:31,204 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:53:31,218 - AnomalyDetector - INFO - Starting model training with Isolation Forest...
+2025-09-22 20:53:31,410 - AnomalyDetector - INFO - Model training completed successfully.
+2025-09-22 20:53:31,475 - AnomalyDetector - INFO - Model and scaler saved to models/anomaly_detector.pkl and models/scaler.pkl
+2025-09-22 20:53:31,476 - root - INFO - Model trained and saved. Ready for prediction.
+2025-09-22 20:54:14,731 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:54:15,401 - PacketSniffer - INFO - Starting packet capture on interface Wi-Fi for 30 seconds
+2025-09-22 20:54:27,983 - PacketSniffer - INFO - Packet capture completed. Captured 1000 packets in 12.58 seconds
+2025-09-22 20:54:28,023 - PacketSniffer - INFO - Packet data saved to data/packet_capture_20250922_205427.csv
+2025-09-22 20:55:09,416 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:55:09,438 - FeatureExtractor - INFO - Extracting features from 1000 packets...
+2025-09-22 20:55:09,445 - FeatureExtractor - INFO - Feature extraction complete. Extracted features for 29 sessions.
+2025-09-22 20:55:09,449 - root - INFO - Extracted features saved to data/packet_capture_20250922_205427_features.csv
+2025-09-22 20:55:21,353 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:55:21,402 - AnomalyDetector - INFO - Model and scaler loaded successfully.
+2025-09-22 20:55:21,407 - root - ERROR - File not found: data/packet_capture_20250922_205423_features.csv
+2025-09-22 20:55:44,233 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:55:44,283 - AnomalyDetector - INFO - Model and scaler loaded successfully.
+2025-09-22 20:55:44,310 - AnomalyDetector - INFO - Anomaly detection complete for 29 sessions.
+2025-09-22 20:55:44,348 - root - WARNING - Detected 2 anomalies.
+2025-09-22 20:59:54,416 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 20:59:54,471 - AnomalyDetector - INFO - Model and scaler loaded successfully.
+2025-09-22 20:59:54,497 - AnomalyDetector - INFO - Anomaly detection complete for 29 sessions.
+2025-09-22 20:59:54,500 - RuleGenerator - WARNING - ANOMALY DETECTED! IP: 192.168.0.1. Blocking...
+2025-09-22 20:59:54,501 - RuleGenerator - INFO - Associated features: {'src_ip': '192.168.0.1', 'dst_ip': '192.168.0.104', 'packet_count': 207, 'bytes_transferred': 18879, 'session_duration': 4.921187, 'packets_per_second': 42.06302260003532, 'bytes_per_second': 3836.269582927858, 'unique_src_ports': 21, 'unique_dst_ports': 21, 'protocol_diversity': 2, 'flag_SYN_count': 36, 'flag_FIN_count': 36, 'flag_ACK_count': 180, 'anomaly_score': -0.0647543917542025, 'prediction': -1}
+2025-09-22 20:59:54,501 - RuleGenerator - INFO - Applying iptables rule: sudo iptables -A INPUT -s 192.168.0.1 -j DROP
+2025-09-22 20:59:54,545 - RuleGenerator - ERROR - Failed to apply iptables rule: Command '['sudo', 'iptables', '-A', 'INPUT', '-s', '192.168.0.1', '-j', 'DROP']' returned non-zero exit status 9009.
+2025-09-22 20:59:54,547 - RuleGenerator - WARNING - ANOMALY DETECTED! IP: 142.250.207.174. Blocking...
+2025-09-22 20:59:54,548 - RuleGenerator - INFO - Associated features: {'src_ip': '142.250.207.174', 'dst_ip': '192.168.0.104', 'packet_count': 308, 'bytes_transferred': 1072898, 'session_duration': 0.715606, 'packets_per_second': 430.40444043230497, 'bytes_per_second': 1499285.9199056465, 'unique_src_ports': 2, 'unique_dst_ports': 2, 'protocol_diversity': 1, 'flag_SYN_count': 2, 'flag_FIN_count': 0, 'flag_ACK_count': 307, 'anomaly_score': -0.0795815983300483, 'prediction': -1}
+2025-09-22 20:59:54,549 - RuleGenerator - INFO - Applying iptables rule: sudo iptables -A INPUT -s 142.250.207.174 -j DROP
+2025-09-22 20:59:54,589 - RuleGenerator - ERROR - Failed to apply iptables rule: Command '['sudo', 'iptables', '-A', 'INPUT', '-s', '142.250.207.174', '-j', 'DROP']' returned non-zero exit status 9009.
+2025-09-22 21:01:53,527 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 21:01:53,591 - AnomalyDetector - INFO - Model and scaler loaded successfully.
+2025-09-22 21:01:53,617 - AnomalyDetector - INFO - Anomaly detection complete for 29 sessions.
+2025-09-22 21:01:53,620 - RuleGenerator - WARNING - ANOMALY DETECTED! IP: 192.168.0.1. Blocking...
+2025-09-22 21:01:53,620 - RuleGenerator - INFO - Associated features: {'src_ip': '192.168.0.1', 'dst_ip': '192.168.0.104', 'packet_count': 207, 'bytes_transferred': 18879, 'session_duration': 4.921187, 'packets_per_second': 42.06302260003532, 'bytes_per_second': 3836.269582927858, 'unique_src_ports': 21, 'unique_dst_ports': 21, 'protocol_diversity': 2, 'flag_SYN_count': 36, 'flag_FIN_count': 36, 'flag_ACK_count': 180, 'anomaly_score': -0.0647543917542025, 'prediction': -1}
+2025-09-22 21:01:53,621 - RuleGenerator - INFO - Applying Windows Firewall rule: netsh advfirewall firewall add rule name="BLOCK_IP_192_168_0_1" dir=in action=block remoteip=192.168.0.1
+2025-09-22 21:01:53,857 - RuleGenerator - INFO - Successfully blocked IP 192.168.0.1 using Windows Firewall.
+2025-09-22 21:01:53,858 - RuleGenerator - WARNING - ANOMALY DETECTED! IP: 142.250.207.174. Blocking...
+2025-09-22 21:01:53,859 - RuleGenerator - INFO - Associated features: {'src_ip': '142.250.207.174', 'dst_ip': '192.168.0.104', 'packet_count': 308, 'bytes_transferred': 1072898, 'session_duration': 0.715606, 'packets_per_second': 430.40444043230497, 'bytes_per_second': 1499285.9199056465, 'unique_src_ports': 2, 'unique_dst_ports': 2, 'protocol_diversity': 1, 'flag_SYN_count': 2, 'flag_FIN_count': 0, 'flag_ACK_count': 307, 'anomaly_score': -0.0795815983300483, 'prediction': -1}
+2025-09-22 21:01:53,859 - RuleGenerator - INFO - Applying Windows Firewall rule: netsh advfirewall firewall add rule name="BLOCK_IP_142_250_207_174" dir=in action=block remoteip=142.250.207.174
+2025-09-22 21:01:53,985 - RuleGenerator - INFO - Successfully blocked IP 142.250.207.174 using Windows Firewall.
+2025-09-22 21:06:30,137 - root - INFO - Starting WiFi Packet Capture Module
+2025-09-22 21:06:30,151 - AnomalyDetector - INFO - Starting model training with Isolation Forest...
+2025-09-22 21:06:30,341 - AnomalyDetector - INFO - Model training completed successfully.
+2025-09-22 21:06:30,404 - AnomalyDetector - INFO - Model and scaler saved to models/anomaly_detector.pkl and models/scaler.pkl
+2025-09-22 21:06:30,405 - root - INFO - Model trained and saved. Ready for prediction.
+2025-10-13 14:10:35,606 - root - INFO - Starting WiFi Packet Capture Module
+2025-10-13 14:21:08,268 - root - INFO - Starting WiFi Packet Capture Module
+2025-10-13 14:21:46,449 - root - INFO - Starting WiFi Packet Capture Module
+2025-10-13 14:21:46,453 - root - ERROR - File not found: true
+2025-10-13 14:22:32,248 - root - INFO - Starting WiFi Packet Capture Module
+2025-10-13 14:23:17,297 - root - INFO - Starting WiFi Packet Capture Module
+2025-10-13 14:23:17,395 - PacketSniffer - INFO - Starting packet capture on interface Wi-Fi for 30 seconds
+2025-10-13 14:23:47,398 - PacketSniffer - INFO - Packet capture completed. Captured 9 packets in 30.00 seconds
+2025-10-13 14:23:47,492 - PacketSniffer - INFO - Packet data saved to data/packet_capture_20251013_142347.csv

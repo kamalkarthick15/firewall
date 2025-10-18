@@ -1,0 +1,62 @@
+import sys
+import subprocess
+import os
+import ctypes
+
+def is_admin():
+    """Check if the script is running with administrator privileges on Windows."""
+    try:
+        # Check for admin rights on Windows
+        return ctypes.windll.shell32.IsUserAnAdmin() != 0
+    except AttributeError:
+        # os.getuid() is for Unix-like systems (Linux/macOS)
+        # This will return False on Windows if the check above fails
+        return False
+
+def test_environment():
+    """Test if the environment is set up correctly."""
+    print("🧪 Testing Environment Setup...")
+    
+    # Test Python version
+    python_version = sys.version_info
+    print(f"✅ Python version: {python_version.major}.{python_version.minor}.{python_version.micro}")
+    
+    # Test imports
+    try:
+        import scapy.all
+        print("✅ Scapy imported successfully")
+    except ImportError:
+        print("❌ Scapy import failed")
+    
+    try:
+        import pandas as pd
+        print("✅ Pandas imported successfully")
+    except ImportError:
+        print("❌ Pandas import failed")
+
+    # Test network privileges
+    print("\n🔒 Checking Network Privileges...")
+    if os.name == 'nt':  # Check if the OS is Windows
+        if is_admin():
+            try:
+                import socket
+                s = socket.socket(socket.AF_INET, socket.SOCK_RAW, socket.IPPROTO_TCP)
+                s.close()
+                print("✅ Network privileges: SUCCESS (Admin rights detected)")
+            except Exception as e:
+                print(f"❌ Network privileges: FAILED ({e})")
+        else:
+            print("⚠️ Network privileges: Need admin rights for packet capture (Not running as admin).")
+    else:  # Assume Unix-like OS (Linux/macOS)
+        try:
+            import socket
+            s = socket.socket(socket.AF_INET, socket.SOCK_RAW, socket.IPPROTO_TCP)
+            s.close()
+            print("✅ Network privileges: SUCCESS")
+        except PermissionError:
+            print("⚠️ Network privileges: Need root/sudo rights for packet capture.")
+    
+    print("\n🧪 Environment test completed! 🎉")
+
+if __name__ == "__main__":
+    test_environment()
